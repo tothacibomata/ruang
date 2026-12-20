@@ -113,10 +113,10 @@ const BOOKS=[
  ['hyperfocus','Hyperfocus','Chris Bailey','Fokus','https://www.penguinrandomhouse.com/books/562033/hyperfocus-by-chris-bailey/',[
   ['Pilih objek perhatian','Tentukan satu hasil yang ingin diselesaikan sebelum mulai bekerja.','Lakukan satu sesi fokus 35 menit dengan satu dokumen dan notifikasi nonaktif.','work'],
   ['Berikan ruang bagi ide','Waktu tenang tanpa tugas dapat membantu memunculkan hubungan antaride.','Jalan santai tanpa membuka HP selama 10 menit, lalu tulis ide yang muncul.','personal']]],
- ['artwar','The Art of War','Sun Tzu','Strategi','https://www.hachettebookgroup.com/titles/sun-tzu/the-art-of-war/9781435171633/',[
+ ['artwar','The Art of War','Sun Tzu','Strategi','https://www.gutenberg.org/ebooks/66706',[
   ['Pahami situasi sebelum bertindak','Tentukan sasaran, keterbatasan, informasi yang belum diketahui, dan pilihan yang tersedia.','Buat peta risiko satu program: sumber daya, hambatan, alternatif, dan langkah pencegahan.','work'],
   ['Utamakan hasil tanpa konflik','Cari penyelesaian yang mencapai tujuan tanpa memperbesar friksi antarorang.','Siapkan alternatif kesepakatan yang menguntungkan dua pihak sebelum rapat koordinasi.','work']]],
- ['success','The Success Principles','Jack Canfield & Janet Switzer','Self-management','https://www.thesuccessprinciples.com/book.html',[
+ ['success','The Success Principles','Jack Canfield & Janet Switzer','Self-management','https://jackcanfield.com/blog/ask-for-what-you-want/',[
   ['Fokus pada respons yang bisa dikendalikan','Pisahkan faktor di luar kendali dan tindakan yang dapat diubah tanpa menyalahkan diri.','Pilih satu hambatan; tulis satu tindakan realistis yang dapat dikerjakan hari ini.','personal'],
   ['Target menjadi langkah nyata','Ubah tujuan luas menjadi indikator dan langkah terukur.','Tentukan satu target 90 hari dan aksi pertama dalam 48 jam.','personal']]],
  ['deepwork','Deep Work','Cal Newport','Fokus','https://www.hachettebookgroup.com/titles/cal-newport/deep-work/9781455586660/',[
@@ -128,19 +128,19 @@ const BOOKS=[
  ['thinking','Thinking, Fast and Slow','Daniel Kahneman','Keputusan','https://academic.macmillan.com/academictrade/9780374533557/thinkingfastandslow/',[
   ['Pisahkan intuisi dan analisis','Kesan pertama berguna, tetapi keputusan penting membutuhkan pemeriksaan bukti.','Untuk satu keputusan investasi proyek, catat asumsi, data, alternatif, dan ketidakpastian.','work'],
   ['Cari data yang menentang dugaan','Uji apakah bukti yang tersedia mendukung kesimpulan awal atau hanya membuatnya nyaman.','Tulis dua bukti yang dapat membatalkan rekomendasi awal dan cari datanya.','work']]],
- ['clear','Clear Thinking','Shane Parrish','Keputusan','https://www.penguin.co.uk/books/458508/clear-thinking-by-parrish-shane/9781804947555',[
+ ['clear','Clear Thinking','Shane Parrish','Keputusan','https://www.penguin.co.uk/books/458508/clear-thinking-by-parrish-shane/9781804947036',[
   ['Jeda sebelum bereaksi','Ketika tekanan atau emosi tinggi, beri ruang agar respons tidak otomatis.','Jika diskusi menjadi menegangkan, catat persoalan dan minta waktu untuk mengecek fakta.','work'],
   ['Ciptakan kondisi keputusan yang baik','Atur proses rutin sebelum keputusan mendesak muncul.','Buat checklist tiga pertanyaan sebelum menyetujui usulan: tujuan, bukti, risiko.','work']]],
  ['talk','How to Talk to Anyone','Leil Lowndes','Komunikasi','https://www.mheducation.com/highered/mhp/product/how-talk-anyone.html',[
   ['Mulai dari konteks bersama','Gunakan lingkungan atau tujuan bersama sebagai pembuka percakapan yang alami.','Siapkan dua pertanyaan terbuka sebelum acara networking atau rapat baru.','work'],
   ['Bangun percakapan timbal balik','Jaga perhatian, beri kesempatan bicara, dan lanjutkan dengan pertanyaan relevan.','Latih percakapan 5 menit dengan bertanya dan mendengarkan tanpa memotong.','personal']]],
- ['essential','Essentialism','Greg McKeown','Fokus','https://www.penguinrandomhouse.com/books/228364/essentialism-by-greg-mckeown/',[
+ ['essential','Essentialism','Greg McKeown','Fokus','https://gregmckeown.com/books/essentialism/',[
   ['Pilih hal yang benar-benar penting','Bedakan pekerjaan bernilai tinggi dari aktivitas yang hanya membuat sibuk.','Tulis 3 prioritas minggu ini dan 1 tugas yang akan ditunda atau didelegasikan.','work'],
   ['Jaga ruang untuk hal utama','Sisakan waktu dan energi untuk tanggung jawab yang paling bermakna.','Review agenda berikutnya dan blok waktu yang tidak boleh terganggu.','personal']]],
  ['five','Five Stars','Carmine Gallo','Komunikasi','https://www.carminegallo.com/books/five-stars/',[
   ['Hubungkan ide dengan kebutuhan audiens','Komunikasikan manfaat, bukti dan tujuan keputusan secara meyakinkan tanpa manipulasi.','Siapkan proposal singkat: masalah, data, manfaat untuk audiens, permintaan keputusan.','work'],
   ['Latih penyampaian yang mudah diingat','Gunakan bahasa sederhana, visual konkret dan pengulangan pesan utama yang wajar.','Latih presentasi 3 menit lalu minta satu orang memberi masukan.','work']]],
- ['indistractable','Indistractable','Nir Eyal','Fokus','https://www.simonandschuster.com/books/Indistractable/Nir-Eyal/9781948836531',[
+ ['indistractable','Indistractable','Nir Eyal','Fokus','https://www.nirandfar.com/how-to-be-indistractable/',[
   ['Kenali pemicu distraksi','Amati keadaan yang mendorong berpindah dari tugas, termasuk rasa bosan atau tidak nyaman.','Catat tiga momen distraksi beserta pemicunya, lalu pilih satu perubahan lingkungan.','personal'],
   ['Buat waktu bagi hal bermakna','Tetapkan kapan aktivitas penting dilakukan, sebelum distraksi mengambil alih.','Blok waktu keluarga, ibadah, dan pekerjaan utama di planner besok.','personal']]],
  ['human','The Laws of Human Nature','Robert Greene','Relasi','https://www.penguinrandomhouse.com/books/317474/the-laws-of-human-nature-by-robert-greene/',[
@@ -150,7 +150,1092 @@ const BOOKS=[
   ['Pahami dinamika pengaruh secara etis','Pelajari kepentingan dan hubungan kuasa agar dapat menjaga integritas dan menghindari manipulasi.','Petakan stakeholder satu program beserta kebutuhan, kewenangan, dan risiko komunikasinya.','work'],
   ['Bangun reputasi lewat konsistensi','Jaga kepercayaan melalui komitmen yang dapat dibuktikan, bukan taktik menipu.','Pilih satu komitmen tim, tentukan bukti hasil dan waktu tindak lanjut yang transparan.','work']]]
 ];
-let bookQuery='',bookTopic='Semua',bookSelected='',bookScope='all';
+
+// v3.1 append-only expansion. Never reorder/remove prior insights: bookTaskId uses index.
+const BOOK_ADDITIONS={
+  "managing": [
+    [
+      "Audit prediksi dan hasil",
+      "Kekuatan paling mudah terlihat dari hasil nyata, bukan hanya penilaian diri. Bandingkan ekspektasi keputusan dengan apa yang sungguh terjadi.",
+      "Sebelum menyetujui satu program, tulis prediksi hasil dan asumsi. Masukkan agenda evaluasi tiga bulan mendatang.",
+      "work",
+      "Akurasi prediksi dan pola keputusan apa yang mulai terlihat?"
+    ],
+    [
+      "Perkuat kemampuan unggulan",
+      "Waktu belajar lebih bernilai jika digunakan untuk mengembangkan kekuatan yang memiliki potensi kontribusi besar.",
+      "Pilih satu kemampuan unggulan, misalnya analisis sistem distribusi. Tentukan materi lanjutan dan satu hasil praktik bulan ini.",
+      "work",
+      "Bukti peningkatan kualitas atau kecepatan apa yang muncul?"
+    ],
+    [
+      "Identifikasi hambatan yang dapat diperbaiki",
+      "Kelemahan pengetahuan dan kebiasaan buruk dapat menghalangi kontribusi yang sebenarnya kuat.",
+      "Ambil satu pekerjaan yang berulang kali tertunda. Pisahkan hambatan kompetensi, proses dan komunikasi; perbaiki satu penyebab.",
+      "work",
+      "Apakah hambatan berkurang tanpa mengorbankan kualitas?"
+    ],
+    [
+      "Cara menerima informasi",
+      "Orang berbeda dalam cara memahami informasi; baca, dengar dan diskusi dapat menghasilkan pemahaman yang berbeda.",
+      "Uji dua cara menerima bahan rapat: membaca memo sebelum rapat dan mendengarkan penjelasan. Bandingkan kualitas pemahaman.",
+      "work",
+      "Cara mana membuat saya lebih siap menjawab?"
+    ],
+    [
+      "Temukan metode belajar pribadi",
+      "Belajar dapat terjadi melalui menulis, berbicara, mengajar maupun mencoba. Kenali metode yang menghasilkan perubahan kemampuan.",
+      "Setelah membaca satu topik, jelaskan tanpa melihat catatan dan tulis bagian yang belum dipahami.",
+      "personal",
+      "Apa yang belum dapat saya jelaskan dengan kata sendiri?"
+    ],
+    [
+      "Posisi pengambil keputusan",
+      "Tidak semua orang berkontribusi terbaik dengan peran yang sama. Kemampuan memberi rekomendasi dan memutuskan perlu dipahami secara realistis.",
+      "Evaluasi keputusan bulan ini: mana yang saya putuskan, mana yang saya sarankan, dan mana yang perlu persetujuan atasan.",
+      "work",
+      "Apakah pembagian tanggung jawab dan kewenangan sudah tepat?"
+    ],
+    [
+      "Lingkungan kerja yang sesuai",
+      "Kinerja dipengaruhi konteks: ritme, struktur, interaksi tim serta toleransi terhadap ketidakpastian.",
+      "Catat dua kondisi terbaik dan dua kondisi terburuk untuk bekerja. Ubah satu kondisi yang berada dalam kendali.",
+      "work",
+      "Apakah kualitas pekerjaan berubah setelah penyesuaian?"
+    ],
+    [
+      "Definisikan kontribusi",
+      "Tentukan kebutuhan situasi, kemampuan yang dapat diberikan dan hasil yang berarti bagi organisasi.",
+      "Susun memo satu halaman tentang kontribusi yang ingin dicapai bidang ren sistem dalam enam bulan: hasil, indikator, langkah.",
+      "work",
+      "Apakah atasan dan tim memahami hasil yang diharapkan?"
+    ],
+    [
+      "Tanggung jawab komunikasi",
+      "Memahami cara kerja diri belum cukup; rekan perlu memahami cara kita bekerja, dan sebaliknya.",
+      "Tanyakan kepada satu rekan bagaimana ia ingin menerima informasi, lalu sepakati format tindak lanjut yang efektif.",
+      "work",
+      "Apakah komunikasi menjadi lebih jelas dan sedikit pengulangan?"
+    ],
+    [
+      "Persiapkan tahap karier berikutnya",
+      "Perjalanan kerja panjang memerlukan pembaruan kemampuan, minat, dan kesempatan berkontribusi di luar rutinitas sekarang.",
+      "Alokasikan satu sesi mingguan untuk calon bidang spesialisasi atau riset S3, dengan hasil yang dapat ditinjau setelah sebulan.",
+      "personal",
+      "Apakah aktivitas ini memberi energi dan arah jangka panjang?"
+    ]
+  ],
+  "ted": [
+    [
+      "Temukan alasan yang membuatmu peduli",
+      "Energi presentasi terasa lebih alami saat topik terhubung dengan nilai dan pengalaman pembicara.",
+      "Tulis mengapa program keandalan jaringan penting bagi pelanggan dan tim; jadikan alasan itu sebagai kalimat pembuka presentasi.",
+      "work",
+      "Apakah pembuka menjelaskan relevansi, bukan hanya judul?"
+    ],
+    [
+      "Bangkitkan rasa ingin tahu",
+      "Informasi baru lebih menarik saat audiens diberi pertanyaan atau kesenjangan pengetahuan untuk diselesaikan.",
+      "Mulai paparan dengan satu pertanyaan yang menantang asumsi umum mengenai kondisi jaringan, lalu jawab menggunakan bukti.",
+      "work",
+      "Apakah peserta ingin mengetahui jawabannya?"
+    ],
+    [
+      "Gunakan cerita yang dapat diverifikasi",
+      "Narasi manusia membantu audiens memahami tujuan dan konsekuensi data, asal fakta tetap akurat.",
+      "Ceritakan satu kasus gangguan layanan yang terverifikasi dalam pola konteks, hambatan, tindakan dan hasil.",
+      "work",
+      "Apakah cerita tetap relevan dan tidak melebih-lebihkan?"
+    ],
+    [
+      "Buat angka punya konteks",
+      "Angka yang abstrak lebih mudah dipahami bila dikaitkan dengan besaran atau situasi yang familier.",
+      "Ubah satu indikator kinerja menjadi perbandingan yang akurat terhadap baseline dan jelaskan implikasinya dalam satu kalimat.",
+      "work",
+      "Apakah orang nonteknis memahami makna angka?"
+    ],
+    [
+      "Ekspresi yang alami",
+      "Nada, jeda dan bahasa tubuh harus membantu pesan, bukan menjadi gerakan yang dibuat-buat.",
+      "Rekam presentasi dua menit; tinjau kecepatan, intonasi, jeda dan gerakan yang tidak perlu.",
+      "personal",
+      "Bagian mana terdengar seperti berbicara dengan manusia?"
+    ],
+    [
+      "Sisipkan kejutan yang relevan",
+      "Temuan yang berlawanan dengan dugaan dapat meningkatkan perhatian, tetapi harus benar dan berguna.",
+      "Pilih satu temuan analisis yang tidak terduga; tampilkan asumsi awal dan bukti pembanding tanpa sensasionalisme.",
+      "work",
+      "Apakah audiens memahami mengapa temuan itu penting?"
+    ],
+    [
+      "Gunakan humor dengan wajar",
+      "Keluwesan dapat membuat suasana nyaman. Humor sebaiknya tidak merendahkan orang atau mengalihkan substansi.",
+      "Temukan satu pengalaman ringan yang relevan, uji kepada rekan, dan gunakan hanya jika terasa natural.",
+      "personal",
+      "Apakah suasana membaik tanpa mengurangi kredibilitas?"
+    ],
+    [
+      "Batasi beban informasi",
+      "Kapasitas perhatian audiens terbatas. Perjelas pesan utama dan potong bahan yang tidak mendukungnya.",
+      "Ambil lima slide padat, pindahkan detail ke lampiran dan susun ulang menjadi tiga gagasan inti.",
+      "work",
+      "Dapatkah audiens mengingat kerangka tanpa membaca ulang?"
+    ],
+    [
+      "Tampilkan visual bermakna",
+      "Gambar, diagram dan perbandingan membantu mengkonkretkan ide yang sulit jika digunakan untuk menjelaskan hubungan penting.",
+      "Ganti satu paragraf teknis dengan diagram yang menunjukkan hubungan sebab-akibat dan label satuan yang jelas.",
+      "work",
+      "Apakah visual menjelaskan sesuatu lebih cepat dari teks?"
+    ],
+    [
+      "Latihan menuju keluwesan",
+      "Presentasi yang terasa spontan biasanya ditopang penguasaan pesan dan latihan, bukan hafalan kata demi kata.",
+      "Latih paparan sesuai batas waktu dua kali, sekali tanpa slide. Minta rekan menuliskan pesan yang ia tangkap.",
+      "work",
+      "Apakah pesan utama tetap sampai saat tidak membaca slide?"
+    ]
+  ],
+  "hyperfocus": [
+    [
+      "Kenali kapasitas fokus",
+      "Perhatian terbatas; berusaha memantau banyak pekerjaan sekaligus dapat mengganggu pengolahan tugas yang rumit.",
+      "Pilih analisis yang sedang dikerjakan; tutup tab yang tidak relevan. Bandingkan tempo kerja dengan sesi multitasking.",
+      "work",
+      "Berapa kali perhatian berpindah dan bagaimana kualitas hasilnya?"
+    ],
+    [
+      "Tentukan niat pekerjaan",
+      "Perhatian lebih terarah jika sebelum bekerja kita mengetahui hasil spesifik yang dituju.",
+      "Sebelum membuka laptop, tulis satu output konkret, misalnya menyelesaikan tabel perbandingan proyek.",
+      "work",
+      "Apakah hasil output tercapai dalam durasi yang direncanakan?"
+    ],
+    [
+      "Kurangi distraksi sebelum mulai",
+      "Pengendalian perhatian lebih ringan jika lingkungan tidak terus-menerus menawarkan kegiatan alternatif.",
+      "Siapkan meja dan perangkat; titipkan ponsel di tempat aman, nonaktifkan notifikasi tidak penting, pertahankan jalur darurat.",
+      "work",
+      "Gangguan mana yang hilang tanpa menghambat koordinasi penting?"
+    ],
+    [
+      "Tangkap perhatian yang berpindah",
+      "Saat pikiran menyimpang, menyadarinya tanpa menghakimi membantu kembali ke tugas.",
+      "Gunakan satu kertas penampung pikiran sampingan. Catat ide atau tugas yang muncul, lalu kembali bekerja.",
+      "work",
+      "Berapa banyak perpindahan yang berhasil ditunda?"
+    ],
+    [
+      "Kelompokkan pekerjaan otomatis",
+      "Tugas rutin dan sederhana dapat dijadwalkan terpisah dari pekerjaan yang banyak membutuhkan perhatian.",
+      "Buat slot untuk administrasi, email, approval rutin; jangan isi blok analisis dengan kegiatan ini.",
+      "work",
+      "Apakah lebih sedikit perpindahan antarjenis pekerjaan?"
+    ],
+    [
+      "Pilih kondisi fokus terbaik",
+      "Perhatian dipengaruhi energi, waktu dan lingkungan, sehingga sesi fokus perlu diuji pada ritme sendiri.",
+      "Coba sesi fokus di pagi dan sore selama beberapa hari; catat durasi efektif dan kualitas hasil.",
+      "personal",
+      "Kapan waktu paling produktif bagi tugas sulit?"
+    ],
+    [
+      "Selingi dengan pemulihan",
+      "Jeda tanpa input yang berlebihan memberi kesempatan memulihkan perhatian dan menampung ide.",
+      "Sesudah sesi fokus, beristirahat 5–10 menit tanpa membuka aplikasi berita atau pesan nonmendesak.",
+      "personal",
+      "Apakah sesi berikutnya terasa lebih mudah dimulai?"
+    ],
+    [
+      "Scatterfocus dengan tujuan",
+      "Membiarkan pikiran mengembara dengan pertanyaan tertentu dapat mendukung eksplorasi alternatif dan kreativitas.",
+      "Bawa satu pertanyaan desain program kerja saat berjalan santai, lalu catat tiga kemungkinan ide tanpa menghakimi.",
+      "work",
+      "Apakah muncul hubungan atau sudut pandang baru?"
+    ],
+    [
+      "Isi pikiran dengan bahan bermutu",
+      "Koneksi kreatif membutuhkan materi untuk dihubungkan. Pilih sumber pengetahuan yang beragam dan berguna.",
+      "Baca satu sumber teknis dan satu sumber lintas disiplin; tulis satu cara menggabungkan keduanya.",
+      "work",
+      "Ide baru mana layak diuji?"
+    ],
+    [
+      "Tinjau ritme fokus mingguan",
+      "Kesadaran terhadap kebiasaan perhatian membantu memilih strategi fokus yang sesuai.",
+      "Pada Jumat, hitung sesi fokus efektif dan pemicu gangguan utama; ubah satu hal untuk minggu depan.",
+      "work",
+      "Apakah rencana baru menargetkan penyebab gangguan paling nyata?"
+    ]
+  ],
+  "artwar": [
+    [
+      "Tujuan yang terukur",
+      "Strategi memerlukan sasaran dan batas yang jelas agar penggunaan sumber daya tidak melebar tanpa arah.",
+      "Nyatakan satu sasaran program distribusi, kriteria berhasil, waktu dan batas anggaran pada satu halaman.",
+      "work",
+      "Apakah seluruh pihak memahami arti keberhasilan yang sama?"
+    ],
+    [
+      "Kenali kemampuan dan konteks",
+      "Penilaian strategi perlu meliputi kemampuan sendiri dan keadaan lingkungan, bukan hanya optimisme.",
+      "Catat kekuatan tim, keterbatasan, dukungan unit, hambatan eksternal dan data yang masih perlu dikonfirmasi.",
+      "work",
+      "Asumsi apa yang dapat mengubah keputusan?"
+    ],
+    [
+      "Bandingkan sebelum berkomitmen",
+      "Persiapan dan perhitungan alternatif mengurangi keputusan yang terlalu bergantung pada keberuntungan.",
+      "Bandingkan tiga skenario eksekusi investasi menggunakan biaya, manfaat, risiko dan kemampuan pelaksanaan.",
+      "work",
+      "Pilihan mana paling kuat meski asumsi berubah?"
+    ],
+    [
+      "Pilih medan yang mendukung",
+      "Konteks tempat dan waktu dapat menentukan apakah suatu strategi efektif.",
+      "Prioritaskan pilot proyek di lokasi dengan data, dukungan, kesiapan personel dan kondisi sistem yang memadai.",
+      "work",
+      "Apakah lokasi memberi peluang pembelajaran yang realistis?"
+    ],
+    [
+      "Pertahankan kesiapan",
+      "Rencana yang baik membutuhkan kesiapan orang, waktu, material, prosedur dan dukungan.",
+      "Susun checklist readiness sebelum proyek dimulai; tetapkan penanggung jawab setiap prasyarat.",
+      "work",
+      "Prasyarat mana yang masih membuat jadwal rentan?"
+    ],
+    [
+      "Fokuskan sumber daya",
+      "Membagi kapasitas terlalu tipis dapat mengurangi hasil pada sasaran paling penting.",
+      "Pilih dua pekerjaan kritis yang membutuhkan sumber daya terbaik dan kurangi beban kegiatan sekunder.",
+      "work",
+      "Apakah konsentrasi sumber daya mempercepat hasil utama?"
+    ],
+    [
+      "Hindari konflik yang tidak produktif",
+      "Pertentangan berkepanjangan menguras energi; gunakan penyelesaian yang tetap menjaga tujuan sah semua pihak.",
+      "Identifikasi satu perselisihan koordinasi dan usulkan batas peran serta jalur eskalasi yang disepakati.",
+      "work",
+      "Apakah masalah teratasi tanpa merusak hubungan kerja?"
+    ],
+    [
+      "Sesuaikan strategi dengan perubahan",
+      "Rencana bukan aturan yang tidak boleh berubah; informasi baru dapat memerlukan pilihan berbeda.",
+      "Tentukan tiga sinyal yang memicu perubahan rencana, misalnya keterlambatan material atau perubahan izin.",
+      "work",
+      "Apakah tim memiliki alternatif sebelum risiko membesar?"
+    ],
+    [
+      "Kejelasan perintah dan koordinasi",
+      "Keputusan perlu diterjemahkan ke tanggung jawab yang bisa dijalankan tanpa ambiguitas.",
+      "Sesudah rapat, kirim daftar keputusan, PIC, tenggat dan definisi hasil yang diterima semua pihak.",
+      "work",
+      "Apakah tindak lanjut jelas tanpa perlu rapat ulang?"
+    ],
+    [
+      "Amankan hasil jangka panjang",
+      "Keberhasilan tidak hanya dinilai dari penyelesaian awal, tetapi juga dampak, kesinambungan, dan biaya berikutnya.",
+      "Buat rencana operasi, pemeliharaan dan monitoring untuk satu proyek setelah serah terima.",
+      "work",
+      "Apakah hasil proyek tetap bernilai setelah implementasi?"
+    ]
+  ],
+  "success": [
+    [
+      "Tentukan alasan pribadi",
+      "Tujuan yang terkait nilai dan alasan pribadi lebih bermakna dibanding mengejar pengakuan semata.",
+      "Tulis satu kalimat tujuan untuk keluarga, pengembangan diri, ibadah dan pekerjaan, lalu pilih fokus kuartal ini.",
+      "personal",
+      "Apakah sasaran sejalan dengan nilai saya?"
+    ],
+    [
+      "Percaya sambil menguji kemampuan",
+      "Keyakinan dapat mendorong tindakan, tetapi perlu dibarengi pembelajaran dan penilaian realitas.",
+      "Pilih satu kemampuan yang selama ini dihindari; coba latihan kecil dengan umpan balik yang spesifik.",
+      "personal",
+      "Apa bukti bahwa kemampuan mulai berkembang?"
+    ],
+    [
+      "Ubah visi menjadi rencana",
+      "Tujuan besar perlu diturunkan menjadi tindakan yang dapat dilakukan dan ditinjau.",
+      "Bagi satu target karier menjadi hasil tahunan, hasil 90 hari dan aktivitas minggu ini.",
+      "work",
+      "Apakah tugas minggu ini benar-benar mengarah ke target?"
+    ],
+    [
+      "Mulai sebelum sempurna",
+      "Persiapan penting, tetapi kemajuan baru terlihat ketika tindakan menghasilkan informasi baru.",
+      "Buat draf pertama proposal dalam satu blok waktu, lalu tentukan bahan yang harus diperkaya.",
+      "work",
+      "Apa yang saya ketahui sekarang setelah mulai?"
+    ],
+    [
+      "Lakukan tindakan kecil konsisten",
+      "Kemajuan besar sering melalui rangkaian pilihan kecil yang berulang dan mudah ditinjau.",
+      "Tetapkan kebiasaan kecil terkait satu sasaran dan cek di Habit Tracker selama tujuh hari.",
+      "personal",
+      "Berapa hari praktik dilakukan dan apa penyebab terlewat?"
+    ],
+    [
+      "Minta bantuan secara jelas",
+      "Dukungan lebih mudah diberikan jika kebutuhan, tujuan dan permintaan dijelaskan dengan spesifik.",
+      "Hubungi satu mentor atau kolega, ajukan satu pertanyaan dengan konteks dan waktu yang diminta.",
+      "work",
+      "Apa masukan yang dapat saya tindak lanjuti?"
+    ],
+    [
+      "Terima penolakan dengan sehat",
+      "Penolakan menyediakan informasi tentang kecocokan, kesiapan atau waktu; hormati batas dan keputusan orang lain.",
+      "Tinjau satu usulan yang tidak diterima. Tanyakan alasannya secara wajar dan pilih apakah perlu revisi atau berhenti.",
+      "personal",
+      "Apa pelajaran yang dapat dipakai tanpa menyalahkan pihak lain?"
+    ],
+    [
+      "Gunakan umpan balik sebagai navigasi",
+      "Umpan balik membantu menyesuaikan jalan menuju tujuan, bukan menetapkan nilai diri.",
+      "Minta rekan menilai satu hasil kerja dari aspek jelas, tepat dan bermanfaat; pilih satu perbaikan.",
+      "work",
+      "Perubahan apa yang memperbaiki output?"
+    ],
+    [
+      "Cari lingkungan pembelajaran",
+      "Orang yang mendukung proses belajar dapat memberi perspektif, inspirasi dan akuntabilitas.",
+      "Susun daftar tiga orang yang dapat menjadi mitra diskusi berbeda, lalu jadwalkan percakapan pertama.",
+      "work",
+      "Apakah percakapan menghasilkan langkah yang lebih jelas?"
+    ],
+    [
+      "Rayakan kemajuan secara proporsional",
+      "Mengakui progres memelihara motivasi dan membantu melihat apa yang telah berhasil, tanpa mengabaikan tantangan.",
+      "Di akhir minggu, catat tiga kemajuan kecil, satu pelajaran dan satu langkah minggu depan.",
+      "personal",
+      "Kemajuan apa yang layak dipertahankan?"
+    ]
+  ],
+  "deepwork": [
+    [
+      "Pilih pekerjaan bernilai tinggi",
+      "Konsentrasi intens paling bermanfaat ketika digunakan pada kegiatan yang menuntut kemampuan dan menghasilkan nilai nyata.",
+      "Pilih satu hasil yang memerlukan penalaran mendalam dan pisahkan dari pekerjaan operasional rutin.",
+      "work",
+      "Apakah saya memilih tugas yang kontribusinya besar?"
+    ],
+    [
+      "Tentukan ritual mulai",
+      "Sesi fokus lebih mudah dilakukan dengan aturan tempat, durasi, peralatan dan hasil yang konsisten.",
+      "Buat ritual awal 5 menit: siapkan bahan, tutup distraksi, tulis output dan tetapkan waktu selesai.",
+      "work",
+      "Berapa kali sesi dimulai tepat waktu?"
+    ],
+    [
+      "Jadwal sesuai realitas pekerjaan",
+      "Tidak semua orang dapat menjauh dari interaksi dalam waktu lama. Pilih pola fokus yang kompatibel dengan tanggung jawab.",
+      "Cari tiga blok fokus realistis minggu ini, dengan jalur kontak untuk kejadian operasional penting.",
+      "work",
+      "Berapa blok yang benar-benar terlaksana?"
+    ],
+    [
+      "Latih toleransi terhadap kejenuhan",
+      "Kebiasaan mencari rangsangan terus-menerus membuat jeda tenang terasa tidak nyaman dan memecah konsentrasi.",
+      "Saat menunggu atau istirahat singkat, tidak membuka HP selama beberapa menit; amati rasa ingin beralih.",
+      "personal",
+      "Apakah dorongan mengecek perangkat berkurang?"
+    ],
+    [
+      "Batasi pencarian informasi",
+      "Riset diperlukan, tetapi menjelajah tanpa batas dapat menjadi pengganti menyelesaikan pekerjaan.",
+      "Sebelum mencari data, tulis pertanyaan, sumber yang diizinkan dan batas waktunya. Akhiri dengan kesimpulan sementara.",
+      "work",
+      "Apakah pencarian menghasilkan bukti untuk keputusan?"
+    ],
+    [
+      "Ukur jam fokus dan output",
+      "Aktivitas mendalam sebaiknya dinilai melalui kualitas hasil dan waktu fokus, bukan sekadar jam kerja panjang.",
+      "Catat durasi fokus efektif dan hasil konkret tiga sesi, seperti tabel final, memo, atau model yang diuji.",
+      "work",
+      "Apa rasio waktu terhadap hasil yang bernilai?"
+    ],
+    [
+      "Audit alat digital",
+      "Nilai suatu alat dari kontribusi terhadap tujuan dibanding biaya perhatian, bukan popularitasnya.",
+      "Tinjau aplikasi yang sering dibuka; nonaktifkan satu yang manfaatnya rendah, pertahankan yang dibutuhkan.",
+      "personal",
+      "Apakah penggunaan waktu menjadi lebih sesuai tujuan?"
+    ],
+    [
+      "Rencanakan hari secara fleksibel",
+      "Membagi waktu menjadi blok membantu memberi tempat untuk prioritas; jadwal dapat direvisi jika keadaan berubah.",
+      "Isi Planner besok dengan blok fokus, koordinasi, istirahat dan cadangan untuk pekerjaan mendesak.",
+      "work",
+      "Berapa banyak prioritas tercapai tanpa memaksakan jadwal?"
+    ],
+    [
+      "Berlatih keterampilan dengan tantangan",
+      "Pekerjaan mendalam dapat menumbuhkan penguasaan ketika praktik memiliki sasaran dan umpan balik.",
+      "Pilih satu aspek simulasi PSS Sincal atau analisis data yang belum dikuasai; lakukan satu studi kasus kecil.",
+      "work",
+      "Kesalahan apa yang berhasil dipahami dan diperbaiki?"
+    ],
+    [
+      "Tutup pekerjaan dengan sistem",
+      "Menyiapkan kelanjutan pekerjaan mengurangi kebutuhan memikirkan tugas terus-menerus saat waktu pribadi.",
+      "Sebelum pulang, pindahkan tugas terbuka ke To-do dengan langkah berikutnya; tetapkan kapan dilanjutkan.",
+      "work",
+      "Apakah waktu keluarga lebih tenang setelah penutupan?"
+    ]
+  ],
+  "skill": [
+    [
+      "Berangkat dari kepentingan lawan bicara",
+      "Percakapan lebih mudah diterima ketika perhatian diberikan pada kebutuhan dan pengalaman orang lain.",
+      "Dalam koordinasi proyek, tanyakan kesulitan utama unit sebelum menjelaskan permintaan bidang.",
+      "work",
+      "Apakah saya benar-benar memahami kebutuhan mereka?"
+    ],
+    [
+      "Hargai kontribusi orang",
+      "Memberi ruang bagi orang lain merasa dihargai dapat memperkuat hubungan jika penghargaan tulus.",
+      "Dalam rapat tim, sebutkan kontribusi spesifik staf dan hasil yang dimungkinkan oleh kontribusinya.",
+      "work",
+      "Apakah penghargaan konkret dan sesuai kenyataan?"
+    ],
+    [
+      "Sepakati titik temu terlebih dahulu",
+      "Perbedaan lebih konstruktif ketika pihak-pihak melihat hal yang sudah disepakati tanpa harus menyetujui semuanya.",
+      "Saat berbeda pendapat, rangkum satu tujuan bersama sebelum membahas alternatif dan keberatan.",
+      "work",
+      "Apakah pembicaraan menjadi lebih fokus pada masalah?"
+    ],
+    [
+      "Akui ketika keliru",
+      "Mengoreksi pendapat sendiri dapat mengurangi defensif dan membangun rasa percaya.",
+      "Jika salah mengutip data, sampaikan koreksi yang jelas dan langkah pencegahan, tanpa membuat alasan berlebihan.",
+      "work",
+      "Apakah orang lain merasa cukup aman mengoreksi saya?"
+    ],
+    [
+      "Ajukan alasan yang bermakna",
+      "Permintaan lebih meyakinkan apabila manfaat dan pertimbangannya jelas bagi penerima, bukan sekadar kehendak pemberi tugas.",
+      "Saat mendelegasikan pekerjaan, jelaskan tujuan, kaitannya dengan layanan, kewenangan dan dukungan yang diberikan.",
+      "work",
+      "Apakah orang memahami alasan serta tanggung jawabnya?"
+    ],
+    [
+      "Bangun suasana percakapan",
+      "Sikap awal yang hangat dan profesional dapat memudahkan interaksi selanjutnya.",
+      "Awali satu percakapan dengan sapaan, perhatian penuh dan nada yang sesuai konteks.",
+      "personal",
+      "Apakah saya memberi kesan terbuka tanpa dibuat-buat?"
+    ],
+    [
+      "Sampaikan kritik dengan hormat",
+      "Kritik sebaiknya diarahkan pada tindakan yang dapat diperbaiki, bukan harga diri orang.",
+      "Pada percakapan empat mata, jelaskan situasi, perilaku, dampak dan sepakati tindakan korektif.",
+      "work",
+      "Apakah kritik menghasilkan perbaikan yang dapat ditinjau?"
+    ],
+    [
+      "Terima kritik tanpa defensif",
+      "Masukan layak didengar dan dipilah; penerimaan tidak mengharuskan semua kritik dianggap benar.",
+      "Rangkum kritik seorang kolega, konfirmasi yang dimaksud, lalu minta contoh konkret sebelum merespons.",
+      "work",
+      "Mana yang perlu saya perbaiki dan mana yang perlu klarifikasi?"
+    ],
+    [
+      "Biasakan terima kasih",
+      "Ucapan terima kasih yang jelas mengakui usaha orang lain dan menjaga hubungan.",
+      "Sampaikan terima kasih kepada seseorang yang membantu minggu ini dengan menyebut kontribusi nyata.",
+      "personal",
+      "Apakah apresiasi saya spesifik dan tulus?"
+    ],
+    [
+      "Bicara singkat dengan tujuan",
+      "Kemampuan menyampaikan pesan berkembang ketika pembicara memahami audiens dan memilih hal penting.",
+      "Sampaikan penjelasan tiga bagian kepada tim: konteks, yang perlu diketahui, dan tindakan berikutnya.",
+      "work",
+      "Apakah penerima dapat mengulang tindakan yang diminta?"
+    ]
+  ],
+  "thinking": [
+    [
+      "Periksa substitusi pertanyaan",
+      "Saat pertanyaan kompleks sulit, pikiran dapat menjawab pertanyaan yang lebih mudah tanpa menyadarinya.",
+      "Untuk penilaian proyek, periksa apakah saya menilai kelayakan sebenarnya atau sekadar kesukaan pada pengusul.",
+      "work",
+      "Pertanyaan apa yang sesungguhnya harus dijawab?"
+    ],
+    [
+      "Ambil angka dasar",
+      "Probabilitas lebih masuk akal jika memperhatikan frekuensi kejadian sebelumnya, bukan hanya kisah yang menonjol.",
+      "Saat mengestimasi risiko keterlambatan, lihat riwayat proyek serupa dan bandingkan dengan informasi terbaru.",
+      "work",
+      "Apakah estimasi berubah setelah menggunakan data pembanding?"
+    ],
+    [
+      "Waspadai anchoring",
+      "Angka awal dapat memengaruhi penilaian berikutnya meskipun relevansinya tidak jelas.",
+      "Buat estimasi biaya atau waktu independen sebelum membaca perkiraan pihak lain; bandingkan selisihnya.",
+      "work",
+      "Seberapa besar angka awal memengaruhi kesimpulan?"
+    ],
+    [
+      "Ketersediaan bukan frekuensi",
+      "Kejadian yang baru, dramatis atau mudah diingat dapat terasa lebih umum daripada yang sebenarnya.",
+      "Sebelum mengubah fokus kinerja akibat satu gangguan besar, lihat tren dan distribusi kejadian beberapa periode.",
+      "work",
+      "Apakah kesan saya cocok dengan data keseluruhan?"
+    ],
+    [
+      "Ukuran sampel penting",
+      "Hasil kelompok kecil lebih mudah berubah karena variasi acak dan tidak selalu mewakili populasi.",
+      "Ketika mengevaluasi pilot teknologi, cek jumlah lokasi, variasi beban dan batas generalisasi.",
+      "work",
+      "Bukti tambahan apa diperlukan sebelum perluasan?"
+    ],
+    [
+      "Koreksi keyakinan berlebihan",
+      "Kesan yakin tidak selalu menunjukkan akurasi; asumsi dan ketidakpastian tetap perlu dinyatakan.",
+      "Sajikan estimasi sebagai rentang beserta asumsi dan kondisi yang bisa membuatnya meleset.",
+      "work",
+      "Apakah rentang yang dibuat sesuai bukti?"
+    ],
+    [
+      "Framing dan pilihan",
+      "Cara suatu pilihan dijelaskan dapat mengubah preferensi, walau substansi dan hasil sebenarnya identik.",
+      "Bandingkan dua versi informasi yang menonjolkan manfaat dan risiko; periksa apakah rekomendasi tetap sama.",
+      "work",
+      "Apakah keputusan berubah hanya karena bahasa penyajian?"
+    ],
+    [
+      "Kerugian dan keterikatan",
+      "Ketidaknyamanan menerima kerugian dan biaya yang sudah dikeluarkan dapat mendorong keputusan lanjutan yang tidak tepat.",
+      "Tinjau proyek bermasalah berdasarkan biaya dan manfaat ke depan, bukan hanya pengeluaran masa lalu.",
+      "work",
+      "Jika proyek baru dimulai sekarang, apakah pilihannya sama?"
+    ],
+    [
+      "Lihat dari luar rencana",
+      "Perkiraan internal mudah mengabaikan pengalaman proyek sejenis; data pembanding dapat mengoreksi optimisme.",
+      "Untuk jadwal program baru, bandingkan durasi beberapa proyek sebelumnya dan tambahkan cadangan berdasar risiko.",
+      "work",
+      "Apakah tenggat lebih realistis?"
+    ],
+    [
+      "Pisahkan pengalaman dan ingatan",
+      "Evaluasi retrospektif dapat terpengaruh kejadian menonjol atau bagian terakhir, bukan keseluruhan pengalaman.",
+      "Catat pengalaman harian perjalanan atau kerja sebelum membuat evaluasi mingguan berdasarkan catatan.",
+      "personal",
+      "Apakah penilaian akhir berbeda dari catatan sehari-hari?"
+    ]
+  ],
+  "clear": [
+    [
+      "Kenali respons emosional otomatis",
+      "Keputusan sering memburuk ketika dorongan sesaat mengambil alih pertimbangan.",
+      "Saat menerima pesan yang membuat jengkel, jangan langsung membalas; identifikasi emosi dan fakta terlebih dahulu.",
+      "personal",
+      "Apakah respons setelah jeda lebih sesuai tujuan?"
+    ],
+    [
+      "Jaga ego dari keputusan",
+      "Kebutuhan terlihat benar bisa membuat seseorang mengabaikan bukti atau mempertahankan gagasan yang kurang tepat.",
+      "Sebelum membela usulan, sebutkan satu kondisi yang membuat usulan saya harus direvisi.",
+      "work",
+      "Apakah saya siap mengganti rekomendasi jika fakta berubah?"
+    ],
+    [
+      "Waspadai tekanan sosial",
+      "Pendapat kelompok dan hierarki dapat mengurangi keberanian meninjau masalah secara mandiri.",
+      "Minta tim menulis penilaian independen sebelum diskusi opsi; tampung perbedaan secara aman.",
+      "work",
+      "Apakah ada risiko yang sebelumnya tidak muncul?"
+    ],
+    [
+      "Putus kebiasaan status quo",
+      "Meneruskan cara lama sering terasa lebih mudah walaupun alternatif lebih tepat untuk kondisi sekarang.",
+      "Pilih satu prosedur rutin dan tanyakan apakah proses ini masih diperlukan serta apakah dapat disederhanakan.",
+      "work",
+      "Apakah perubahan meningkatkan hasil tanpa mengabaikan kontrol?"
+    ],
+    [
+      "Tanggung jawab atas tindakan",
+      "Menata respons lebih bermanfaat daripada berkutat dengan hal yang tidak bisa diubah.",
+      "Untuk masalah satu proyek, petakan hal dalam kendali, tindakan berikutnya, dan siapa yang perlu dilibatkan.",
+      "work",
+      "Apakah langkah selanjutnya jelas dan dapat dijalankan?"
+    ],
+    [
+      "Perbaiki posisi sebelum memilih",
+      "Keputusan lebih tenang bila memiliki cadangan waktu, pengetahuan, dukungan dan pilihan.",
+      "Jadwalkan analisis risiko sebelum tenggat persetujuan dan siapkan alternatif jika informasi belum lengkap.",
+      "work",
+      "Apakah keputusan tidak lagi tergantung pada satu pilihan?"
+    ],
+    [
+      "Tetapkan aturan sebelum tekanan datang",
+      "Aturan sederhana yang ditetapkan saat tenang dapat mengurangi keputusan impulsif berulang.",
+      "Buat ketentuan pribadi: untuk keputusan penting tanpa data lengkap, minta klarifikasi dan dokumentasikan alasan.",
+      "work",
+      "Apakah aturan membantu mengelola tekanan waktu?"
+    ],
+    [
+      "Tentukan masalah yang benar",
+      "Solusi bagus tidak membantu jika pertanyaan dasar keliru atau gejala disamakan dengan penyebab.",
+      "Tuliskan masalah dalam satu kalimat, lalu gunakan bukti untuk membedakan gejala dan penyebab.",
+      "work",
+      "Apakah solusi yang dibahas benar-benar mengenai penyebab?"
+    ],
+    [
+      "Gunakan opsi yang dapat dibalik",
+      "Keputusan reversibel dapat diuji cepat; keputusan sulit dibatalkan membutuhkan pemeriksaan lebih mendalam.",
+      "Kelompokkan tiga keputusan menurut biaya membaliknya. Pilih satu eksperimen skala kecil sebelum komitmen besar.",
+      "work",
+      "Informasi apa diperoleh dari eksperimen tersebut?"
+    ],
+    [
+      "Catat keputusan dan pembelajaran",
+      "Menilai proses berdasarkan informasi saat keputusan dibuat mencegah pembelajaran yang hanya terpaku pada hasil akhir.",
+      "Buat jurnal keputusan: fakta, asumsi, opsi, alasan, risiko dan tanggal tinjau ulang.",
+      "work",
+      "Apa yang baik atau keliru dalam proses, bukan sekadar hasil?"
+    ]
+  ],
+  "talk": [
+    [
+      "Sambutan yang memberi perhatian",
+      "Kesan awal dipengaruhi fokus, keramahan dan respons terhadap kedatangan orang lain.",
+      "Saat bertemu rekan baru, beri kontak mata yang nyaman, sapaan natural dan perhatian penuh sebelum membuka topik.",
+      "personal",
+      "Apakah interaksi terasa hangat tanpa berlebihan?"
+    ],
+    [
+      "Bahasa tubuh terbuka",
+      "Postur dan ekspresi dapat memberi sinyal kesiapan bercakap. Perhatikan norma budaya dan kenyamanan lawan bicara.",
+      "Dalam pertemuan, singkirkan HP, arahkan badan secara wajar dan amati apakah komunikasi lebih lancar.",
+      "work",
+      "Apakah ada gestur yang membuat saya terlihat tidak tertarik?"
+    ],
+    [
+      "Bersiap sebelum networking",
+      "Pengetahuan dasar tentang acara memudahkan percakapan yang berguna tanpa harus menghafal skrip.",
+      "Sebelum seminar, baca tema acara dan siapkan tiga pertanyaan terkait minat peserta.",
+      "work",
+      "Pertanyaan mana memunculkan diskusi terbaik?"
+    ],
+    [
+      "Nama dan detail sebagai pengingat",
+      "Mengingat nama dan konteks membuat percakapan berlanjut secara personal, tanpa mengumpulkan informasi berlebihan.",
+      "Setelah acara, catat nama, peran profesional dan topik tindak lanjut orang yang memang ingin terhubung.",
+      "work",
+      "Apakah saya dapat menyapa kembali secara tepat?"
+    ],
+    [
+      "Berikan jawaban yang membuka percakapan",
+      "Jawaban terlalu pendek atau hanya tentang jabatan dapat menutup kesempatan bertukar pikiran.",
+      "Siapkan perkenalan singkat dengan satu aktivitas atau minat yang memungkinkan orang mengajukan pertanyaan lanjutan.",
+      "personal",
+      "Apakah perkenalan mendorong percakapan dua arah?"
+    ],
+    [
+      "Ikuti minat yang nyata",
+      "Pertanyaan terbuka dan tanggapan terhadap kata kunci memudahkan alur alami.",
+      "Saat berdiskusi dengan orang baru, perhatikan topik yang ia pilih dan ajukan pertanyaan yang tulus.",
+      "personal",
+      "Apa yang benar-benar saya pelajari tentang orang ini?"
+    ],
+    [
+      "Pahami bahasa profesional audiens",
+      "Keakraban meningkat ketika istilah dan contoh selaras dengan konteks, tapi jangan berpura-pura menguasai bidang yang asing.",
+      "Untuk rapat lintas fungsi, pelajari istilah penting dan ubah singkatan teknis menjadi bahasa yang umum.",
+      "work",
+      "Apakah pihak lain lebih mudah memahami maksud saya?"
+    ],
+    [
+      "Gunakan pujian secara autentik",
+      "Pujian yang sesuai bukti lebih berharga daripada sanjungan berlebihan demi memperoleh keuntungan.",
+      "Sampaikan penghargaan terhadap satu gagasan atau tindakan yang benar-benar membantu, tanpa meminta imbalan.",
+      "work",
+      "Apakah penghargaan saya terasa spesifik?"
+    ],
+    [
+      "Etika komunikasi melalui telepon",
+      "Tanpa ekspresi visual, kejelasan tujuan, nada dan penghormatan terhadap waktu semakin penting.",
+      "Sebelum menelepon, siapkan tujuan singkat, tanyakan apakah waktunya tepat, dan simpulkan tindak lanjut.",
+      "work",
+      "Apakah pesan tersampaikan tanpa menyita waktu berlebihan?"
+    ],
+    [
+      "Akhiri dan tindak lanjuti dengan baik",
+      "Penutupan yang sopan dan tindak lanjut sesuai kesepakatan memberi kesinambungan hubungan.",
+      "Setelah pertemuan yang relevan, kirim pesan terima kasih singkat dan satu tindak lanjut yang memang disetujui.",
+      "work",
+      "Apakah hubungan berkembang secara natural dan saling menghormati?"
+    ]
+  ],
+  "essential": [
+    [
+      "Sadari bahwa pilihan memiliki harga",
+      "Setiap komitmen memakan waktu dan energi yang tidak bisa digunakan untuk hal lain.",
+      "Tinjau satu permintaan baru: kegiatan mana yang harus digeser jika permintaan diterima?",
+      "work",
+      "Apakah pengorbanannya layak untuk manfaat yang diperoleh?"
+    ],
+    [
+      "Tegaskan kriteria prioritas",
+      "Memiliki ukuran yang jelas membantu menyaring kesempatan yang menarik tetapi kurang penting.",
+      "Buat tiga kriteria keputusan program: kontribusi pada sasaran, urgensi yang valid, dan kapasitas pelaksanaan.",
+      "work",
+      "Apakah setiap usulan prioritas melewati kriteria ini?"
+    ],
+    [
+      "Sisakan ruang untuk berpikir",
+      "Agenda yang penuh tanpa jeda menyulitkan penilaian peluang dan masalah dengan tenang.",
+      "Jadwalkan 30 menit tanpa rapat untuk meninjau pilihan dan pekerjaan penting minggu ini.",
+      "work",
+      "Apakah waktu berpikir menghasilkan prioritas lebih tajam?"
+    ],
+    [
+      "Amati pola di luar detail",
+      "Memahami gambaran besar membantu melihat sinyal penting yang tertutup kesibukan harian.",
+      "Dari laporan mingguan, pilih satu tren utama dan tanyakan penyebab serta implikasinya terhadap sasaran.",
+      "work",
+      "Apakah tren tersebut lebih bermakna daripada daftar aktivitas?"
+    ],
+    [
+      "Hargai istirahat dan pemulihan",
+      "Kapasitas berpikir dan energi perlu dijaga; selalu tersedia bukan berarti selalu efektif.",
+      "Sisihkan waktu tidur yang cukup, kegiatan keluarga, dan jeda yang realistis pada agenda.",
+      "personal",
+      "Apakah istirahat membantu menjaga fokus dan kesabaran?"
+    ],
+    [
+      "Tolak atau negosiasikan secara elegan",
+      "Batasan bisa dinyatakan dengan menghargai permintaan serta menjelaskan prioritas dan pilihan yang tersedia.",
+      "Jika pekerjaan tambahan bentrok, tanyakan prioritas mana yang perlu dipindahkan dan tawarkan jadwal alternatif.",
+      "work",
+      "Apakah kesepakatan terbentuk tanpa komitmen berlebihan?"
+    ],
+    [
+      "Keluar dari komitmen tak produktif",
+      "Komitmen masa lalu layak dievaluasi ulang ketika tidak lagi berkontribusi pada tujuan.",
+      "Tinjau satu laporan atau rapat berulang: berhenti, sederhanakan, delegasikan, atau pertahankan berdasarkan manfaat.",
+      "work",
+      "Berapa waktu yang berhasil dikembalikan ke hal penting?"
+    ],
+    [
+      "Ciptakan batas yang jelas",
+      "Batas membantu melindungi hal yang bernilai dan mencegah konflik ekspektasi yang berulang.",
+      "Tentukan waktu khusus koordinasi nonmendesak dan mekanisme kontak untuk keadaan darurat.",
+      "work",
+      "Apakah batas jelas bagi tim dan keluarga?"
+    ],
+    [
+      "Bangun cadangan dan hilangkan hambatan",
+      "Pelaksanaan lebih lancar ketika keterlambatan yang mungkin terjadi diperhitungkan dan proses penghambat diperbaiki.",
+      "Tambahkan buffer realistis untuk satu deadline dan identifikasi satu bottleneck yang perlu diselesaikan lebih awal.",
+      "work",
+      "Apakah rencana lebih tahan terhadap ketidakpastian?"
+    ],
+    [
+      "Mulai dari kemajuan sederhana",
+      "Langkah kecil yang berulang membuat sasaran penting lebih mudah dimulai dibanding menunggu kondisi sempurna.",
+      "Pilih satu tindakan minimal yang akan dilakukan hari ini untuk tujuan utama; ulang dan tinjau dalam tujuh hari.",
+      "personal",
+      "Apakah tindakan kecil menghasilkan ritme yang berkelanjutan?"
+    ]
+  ],
+  "five": [
+    [
+      "Bangun kredibilitas sebelum klaim",
+      "Kepercayaan tumbuh melalui kompetensi, integritas, dan keterbukaan terhadap batas pengetahuan.",
+      "Saat mengusulkan proyek, jelaskan bukti kemampuan tim, rujukan data, serta ketidakpastian yang belum terjawab.",
+      "work",
+      "Apakah alasan mempercayai usulan dapat diperiksa?"
+    ],
+    [
+      "Bernalar dengan bukti",
+      "Persuasi yang baik tidak cukup dengan antusiasme; argumen harus menghubungkan data dengan kesimpulan.",
+      "Bangun satu lembar rekomendasi dengan klaim, dua bukti, alternatif, dan keterbatasan.",
+      "work",
+      "Apakah kesimpulan mengikuti data tanpa lompatan logika?"
+    ],
+    [
+      "Hubungkan manfaat dengan emosi secara etis",
+      "Orang merespons arti sebuah keputusan bagi kehidupan mereka. Gunakan contoh nyata tanpa mengeksploitasi rasa takut.",
+      "Jelaskan dampak satu program pada pelanggan melalui satu contoh yang benar dan tanpa data pribadi.",
+      "work",
+      "Apakah manfaat terasa konkret namun tetap jujur?"
+    ],
+    [
+      "Jelaskan mengapa hal ini penting",
+      "Ide mudah dilupakan ketika audiens hanya melihat mekanismenya tanpa memahami tujuan dan dampak.",
+      "Sebelum membahas desain teknis, tulis satu kalimat manfaat bagi pemangku kepentingan dan satu bukti.",
+      "work",
+      "Apakah manfaat dipahami tanpa penjelasan panjang?"
+    ],
+    [
+      "Sederhanakan pesan kompleks",
+      "Bahasa yang jelas membuat keahlian dapat dipahami orang dari bidang berbeda tanpa mereduksi fakta penting.",
+      "Ubah penjelasan tentang AMI atau sistem distribusi menjadi tiga kalimat untuk audiens nonteknis.",
+      "work",
+      "Bagian mana masih membutuhkan klarifikasi?"
+    ],
+    [
+      "Buat perbandingan yang tepat",
+      "Analogi dapat mempercepat pemahaman selama batas dan perbedaannya disampaikan secara jujur.",
+      "Buat analogi sehari-hari untuk satu konsep listrik, lalu jelaskan satu hal yang tidak tercakup analogi itu.",
+      "work",
+      "Apakah analogi membantu tanpa menciptakan miskonsepsi?"
+    ],
+    [
+      "Gunakan cerita sebagai jembatan",
+      "Cerita kasus mempertemukan angka, masalah dan tujuan manusia; substansi tetap harus dapat diverifikasi.",
+      "Uraikan satu keberhasilan tim melalui kondisi awal, tindakan bersama, bukti hasil dan pembelajaran.",
+      "work",
+      "Apa gagasan yang diingat audiens setelah mendengar cerita?"
+    ],
+    [
+      "Bina kemampuan menyampaikan gagasan",
+      "Kemampuan komunikasi adalah bagian dari kompetensi profesional, bukan sekadar pelengkap teknis.",
+      "Setiap minggu pilih satu konsep sulit untuk dijelaskan dalam tiga menit kepada orang dari bidang berbeda.",
+      "personal",
+      "Apakah umpan balik menunjukkan kejelasan meningkat?"
+    ],
+    [
+      "Sesuaikan pesan dengan audiens",
+      "Kebutuhan dan keputusan audiens berbeda; fakta sama dapat disusun dengan konteks yang berbeda.",
+      "Siapkan versi satu menit untuk GM, versi teknis untuk tim, dan versi manfaat untuk pengguna layanan.",
+      "work",
+      "Apakah tiap versi menjawab kebutuhan audiensnya tanpa mengubah fakta?"
+    ],
+    [
+      "Tutup dengan permintaan keputusan yang jelas",
+      "Komunikasi menjadi tindakan ketika penerima memahami keputusan, langkah atau dukungan yang diminta.",
+      "Akhiri proposal dengan satu permintaan spesifik, PIC, tenggat dan cara menilai hasil.",
+      "work",
+      "Apakah rapat menghasilkan keputusan yang jelas?"
+    ]
+  ],
+  "indistractable": [
+    [
+      "Bedakan niat dan distraksi",
+      "Aktivitas yang sama dapat mendukung atau mengganggu tujuan, tergantung rencana yang dibuat sebelum melakukannya.",
+      "Bandingkan jadwal besok dengan penggunaan waktu aktual. Tandai aktivitas yang selaras dengan niat awal.",
+      "personal",
+      "Apakah distraksi dikenali berdasarkan niat, bukan jenis aplikasi?"
+    ],
+    [
+      "Kenali ketidaknyamanan sebelum beralih",
+      "Dorongan untuk menghindar sering muncul bersama rasa bosan, cemas, atau tugas yang terlalu sulit.",
+      "Saat ingin meninggalkan tugas, catat emosi dan kebutuhan di balik dorongan, lalu pilih respons yang wajar.",
+      "personal",
+      "Adakah pola pemicu internal yang berulang?"
+    ],
+    [
+      "Tunda dorongan sebentar",
+      "Mengamati dorongan tanpa langsung mengikutinya memberi kesempatan memilih tindakan yang lebih sesuai tujuan.",
+      "Saat ingin mengecek media sosial, beri jeda beberapa menit dan selesaikan satu unit tugas lebih dahulu.",
+      "personal",
+      "Apakah dorongan berubah setelah jeda?"
+    ],
+    [
+      "Buat aktivitas lebih menarik",
+      "Tugas penting dapat terasa mudah dihindari jika bentuknya terlalu besar atau tidak memberi umpan balik.",
+      "Ubah tugas membosankan menjadi sesi singkat dengan sasaran yang terukur, kemudian lihat kemajuannya.",
+      "work",
+      "Apakah tugas menjadi lebih mudah dimulai?"
+    ],
+    [
+      "Jadwalkan nilai pribadi",
+      "Waktu kerja, hubungan, dan kebutuhan diri harus dijadwalkan agar semua memperoleh perhatian yang layak.",
+      "Isi kalender minggu ini dengan slot keluarga, ibadah, istirahat, olahraga dan satu fokus kerja utama.",
+      "personal",
+      "Apakah jadwal mencerminkan nilai yang saya anut?"
+    ],
+    [
+      "Sync kalender dengan orang terkait",
+      "Interupsi sering berasal dari ekspektasi yang tidak tersampaikan; koordinasi membuat waktu fokus lebih realistis.",
+      "Beritahu tim kapan tersedia dan kapan fokus, sambil sepakati jalur untuk keadaan darurat.",
+      "work",
+      "Apakah kebutuhan koordinasi tetap terpenuhi?"
+    ],
+    [
+      "Rancang ulang notifikasi",
+      "Pemicu eksternal yang tidak mendukung tujuan sebaiknya dikurangi, tanpa menghilangkan kanal penting.",
+      "Tinjau notifikasi ponsel dan komputer; pertahankan peringatan yang penting dan matikan yang tidak relevan.",
+      "personal",
+      "Berapa interupsi yang turun?"
+    ],
+    [
+      "Kelola email dan chat dengan aturan",
+      "Komunikasi digital perlu dikelola berdasarkan urgensi dan tujuan, bukan dorongan mengecek setiap saat.",
+      "Tetapkan slot memeriksa pesan biasa dan informasikan standar respons untuk kebutuhan mendesak.",
+      "work",
+      "Apakah konsentrasi membaik tanpa menghambat komunikasi?"
+    ],
+    [
+      "Tambahkan hambatan pada gangguan",
+      "Setelah memahami pemicu dan membuat jadwal, ubah lingkungan agar aktivitas yang tidak diinginkan membutuhkan keputusan sadar.",
+      "Pindahkan aplikasi hiburan dari layar depan atau gunakan batas aplikasi selama blok fokus.",
+      "personal",
+      "Apakah pilihan yang disengaja lebih mudah daripada kebiasaan?"
+    ],
+    [
+      "Bangun komitmen tanpa hukuman",
+      "Identitas dan kesepakatan yang dipilih sendiri dapat mendukung konsistensi; pelanggaran menjadi bahan evaluasi, bukan alasan menghukum diri.",
+      "Buat komitmen sederhana dengan pasangan atau rekan untuk satu waktu bebas distraksi yang disepakati bersama.",
+      "personal",
+      "Apa penyesuaian yang membuat komitmen lebih mudah dijaga?"
+    ]
+  ],
+  "human": [
+    [
+      "Pahami emosi sebelum mengambil kesimpulan",
+      "Emosi dapat memengaruhi interpretasi dan keputusan. Kesadaran akan bias perasaan memudahkan pemeriksaan fakta.",
+      "Tunda satu keputusan yang muncul saat tersinggung; tulis fakta, asumsi dan alternatif respons yang lebih tenang.",
+      "work",
+      "Apakah keputusan berubah setelah emosi mereda?"
+    ],
+    [
+      "Latih empati tanpa membaca pikiran",
+      "Pemahaman tentang orang lain lebih kuat ketika dibangun dari mendengar dan mengonfirmasi, bukan menebak motif.",
+      "Dalam percakapan sulit, tanyakan kekhawatiran lawan bicara dan ulangi pemahaman untuk dikoreksi.",
+      "personal",
+      "Apa asumsi awal saya yang tidak tepat?"
+    ],
+    [
+      "Bedakan persona dan perilaku konsisten",
+      "Kesan awal dan citra yang ditampilkan tidak selalu mewakili kebiasaan seseorang; pola tindakan lebih informatif.",
+      "Periksa komitmen dan perilaku yang dapat diamati dari waktu ke waktu sebelum menyimpulkan reliabilitas.",
+      "work",
+      "Apakah penilaian saya bertumpu pada bukti yang cukup?"
+    ],
+    [
+      "Waspadai pola yang berulang",
+      "Perilaku berulang memberi petunjuk tentang kebiasaan, tetapi konteks dan perubahan tetap perlu dipertimbangkan.",
+      "Tinjau satu masalah koordinasi berulang berdasarkan kejadian yang terdokumentasi, lalu perbaiki sistem kerja.",
+      "work",
+      "Apakah masalah berkurang setelah konteks diperbaiki?"
+    ],
+    [
+      "Pahami reaksi defensif",
+      "Orang terkadang mempertahankan pandangan karena merasa status, identitas atau kepentingannya terancam.",
+      "Saat menyampaikan masukan, fokus pada dampak tindakan dan tanyakan alternatif, bukan menyerang pribadi.",
+      "work",
+      "Apakah percakapan menghasilkan solusi yang disepakati?"
+    ],
+    [
+      "Akui sisi diri yang kurang nyaman",
+      "Kebutuhan akan pengakuan, rasa iri atau keinginan mengendalikan dapat memengaruhi perilaku tanpa disadari.",
+      "Dalam refleksi malam, identifikasi satu reaksi pribadi yang tidak ideal dan tindakan pemulihan yang konkret.",
+      "personal",
+      "Bagaimana menjaga kesadaran tanpa menghakimi diri?"
+    ],
+    [
+      "Amati pengaruh perbandingan sosial",
+      "Perbandingan dengan orang lain dapat memicu rasa rendah diri atau persaingan yang tidak produktif.",
+      "Ketika membandingkan pencapaian, kembalikan ukuran ke tujuan pribadi dan pilih satu langkah pengembangan.",
+      "personal",
+      "Apakah fokus bergeser ke kemajuan diri sendiri?"
+    ],
+    [
+      "Perhatikan emosi kelompok",
+      "Suasana kelompok dapat memperkuat keyakinan dan tindakan tanpa pemeriksaan independen.",
+      "Sebelum rapat keputusan, minta pandangan tertulis dan jadikan perbedaan pendapat sebagai masukan yang sah.",
+      "work",
+      "Apakah pendapat minoritas terdengar dengan adil?"
+    ],
+    [
+      "Jaga tujuan jangka panjang",
+      "Perhatian pada reaksi sesaat dapat mengaburkan konsekuensi jangka panjang bagi reputasi, keluarga dan pekerjaan.",
+      "Sebelum merespons konflik, tanya apakah tindakan ini mendukung hubungan dan tujuan satu tahun ke depan.",
+      "personal",
+      "Respons apa yang paling konsisten dengan nilai saya?"
+    ],
+    [
+      "Pahami konteks manusia di balik kinerja",
+      "Kinerja seseorang bisa dipengaruhi kapasitas, motivasi, lingkungan dan tekanan; hindari memberi label kepribadian tanpa dasar.",
+      "Saat staf mengalami kendala, diskusikan hambatan, dukungan dan ekspektasi secara pribadi.",
+      "work",
+      "Apakah bantuan yang diberikan mengarah pada perbaikan nyata?"
+    ]
+  ],
+  "power": [
+    [
+      "Mengenali struktur kewenangan",
+      "Pengaruh dalam organisasi tidak selalu sama dengan jabatan formal. Pemahaman struktur membantu komunikasi yang tepat.",
+      "Buat peta pengambil keputusan, penasihat, pelaksana dan pihak terdampak untuk satu program, dengan dasar kewenangan yang jelas.",
+      "work",
+      "Apakah jalur konsultasi dan persetujuan sudah benar?"
+    ],
+    [
+      "Hargai peran pemberi mandat",
+      "Keberhasilan tim dapat menimbulkan ketegangan jika pembagian kontribusi dan tanggung jawab tidak jelas.",
+      "Sampaikan pencapaian proyek dengan mengakui kontribusi staf dan dukungan pimpinan secara akurat.",
+      "work",
+      "Apakah atribusi adil dan sesuai fakta?"
+    ],
+    [
+      "Jaga informasi yang memang perlu dilindungi",
+      "Keterbukaan penting, namun informasi yang sensitif atau belum terverifikasi harus dikelola sesuai aturan.",
+      "Pisahkan bahan rapat yang boleh disebarkan dari dokumen terbatas; gunakan jalur resmi tanpa menyembunyikan fakta wajib.",
+      "work",
+      "Apakah transparansi berjalan bersama kepatuhan?"
+    ],
+    [
+      "Kendalikan dorongan berbicara berlebihan",
+      "Pernyataan yang tidak perlu dapat membuka kesalahpahaman, terutama ketika fakta belum lengkap.",
+      "Siapkan tiga poin faktual sebelum rapat sensitif, lalu jawab pertanyaan sesuai informasi yang benar-benar diketahui.",
+      "work",
+      "Apakah pesan tetap jelas tanpa spekulasi?"
+    ],
+    [
+      "Waspadai ketergantungan berlebihan",
+      "Konsentrasi pengetahuan atau akses pada satu pihak dapat menciptakan kerentanan organisasi.",
+      "Dokumentasikan proses kritis, buat mekanisme pengganti dan berbagi kemampuan sesuai aturan akses.",
+      "work",
+      "Apakah pekerjaan masih dapat berjalan jika satu orang tidak tersedia?"
+    ],
+    [
+      "Kenali kepentingan yang saling terkait",
+      "Permintaan dan aliansi lebih mudah dipahami ketika melihat manfaat, kewenangan dan risiko setiap pihak.",
+      "Dalam koordinasi antarunit, buat daftar kebutuhan sah semua pihak dan pilih solusi dengan manfaat bersama.",
+      "work",
+      "Apakah kesepakatan tidak bergantung pada tekanan atau manipulasi?"
+    ],
+    [
+      "Pilih waktu komunikasi dengan bijak",
+      "Pesan yang kuat dapat gagal jika disampaikan saat informasi belum siap atau forum tidak tepat.",
+      "Tentukan forum dan waktu yang sesuai untuk satu usulan penting; lengkapi data dan koordinasi yang diperlukan.",
+      "work",
+      "Apakah pihak terkait menerima informasi saat siap membahasnya?"
+    ],
+    [
+      "Tetap mandiri dalam menilai masukan",
+      "Sanjungan, tekanan dan janji dapat memengaruhi penilaian. Keputusan tetap harus berdasar kepentingan yang sah.",
+      "Untuk satu penawaran atau rekomendasi, cek bukti, konflik kepentingan dan prosedur persetujuan.",
+      "work",
+      "Apakah rekomendasi bisa dipertanggungjawabkan secara terbuka?"
+    ],
+    [
+      "Bersikap tegas tanpa dominasi",
+      "Keberanian bertindak penting ketika ada mandat dan bukti, tetapi ketegasan bukan alasan mengabaikan hak pihak lain.",
+      "Sampaikan satu keputusan yang sudah matang dengan alasan, aturan, dan ruang untuk menyampaikan keberatan yang valid.",
+      "work",
+      "Apakah keputusan tegas sekaligus adil?"
+    ],
+    [
+      "Pelajari manipulasi sebagai perlindungan",
+      "Taktik kuasa yang merendahkan orang bukan pedoman moral; memahami pola membantu mengenali dan menghindarinya.",
+      "Catat contoh tekanan tidak sehat yang pernah terlihat, tentukan batas yang tepat dan cari jalur konsultasi resmi.",
+      "personal",
+      "Apa tanda bahaya dan cara menjaga integritas?"
+    ]
+  ]
+};
+for(const b of BOOKS){b[5].push(...(BOOK_ADDITIONS[b[0]]||[]))}
+let bookQuery='',bookTopic='Semua',bookSelected='',bookScope='all',bookDetailQuery='',bookDetailStatus='all';
 const bookTopics=['Semua','Self-management','Fokus','Komunikasi','Keputusan','Strategi','Relasi','Lainnya'];
 const bookTaskId=(bookId,num)=>'ri-'+bookId+'-'+num;
 function activeAction(bookId,num){return db.tasks.find(t=>t.id===bookTaskId(bookId,num))}
@@ -166,25 +1251,42 @@ function knowledge(){
 }
 function bookCards(a){return a.map(b=>{const s=bookStats(b);return '<button class="book-card" onclick="openBook(\''+b[0]+'\')"><div class="book-mark '+(b[3]==='Fokus'?'focus':b[3]==='Komunikasi'?'comm':b[3]==='Strategi'?'strategy':'')+'">'+ico('knowledge')+'</div><div class="book-card-body"><span class="tag">'+esc(b[3])+'</span><h3>'+esc(b[1])+'</h3><p class="small">'+esc(b[2]||'Catatan pribadi')+'</p><p class="meta">'+s.done+'/'+b[5].length+' aksi diterapkan</p></div><span class="book-arrow">›</span></button>'}).join('')||'<div class="panel">'+empty('Belum ada hasil','Coba ubah kata kunci atau topik.')+'</div>'}
 function renderBookList(){const all=allBooks(),q=bookQuery.trim().toLowerCase();$('#book-list').innerHTML=bookCards(all.filter(b=>(bookTopic==='Semua'||b[3]===bookTopic)&&(!q||[b[1],b[2],b[3],...b[5].flat()].join(' ').toLowerCase().includes(q))))}
-function openBook(id){bookSelected=id;page='knowledge';render();window.scrollTo(0,0)}
+function openBook(id){bookSelected=id;bookDetailQuery='';bookDetailStatus='all';page='knowledge';render();window.scrollTo(0,0)}
+function insightPrompt(i){return i[4]||'Apa yang berubah setelah saya mencoba latihan ini? Bukti apa yang saya miliki dan apa langkah berikutnya?'}
+function detailRows(b){
+ const q=bookDetailQuery.trim().toLowerCase(), status=bookDetailStatus;
+ // Preserve original indices even for filtered cards; IDs remain stable across releases.
+ return b[5].map((i,n)=>({i,n,t:activeAction(b[0],n)})).filter(({i,t})=>
+  (!q||i.join(' ').toLowerCase().includes(q))&&
+  (status==='all'||(status==='new'&&!t)||(status==='active'&&t&&!t.done)||(status==='done'&&t?.done)));
+}
+function detailCards(b){
+ const rows=detailRows(b);
+ return rows.map(({i,n,t})=>'<article class="panel insight-panel"><div class="insight-meta"><span class="tag">'+(i[3]==='work'?'Kerja':'Pribadi')+'</span><span class="insight-state '+(t?.done?'is-done':'')+'">'+(t?.done?'✓ Diterapkan':t?'Dalam To-do':'Belum dipilih')+'</span></div><h2>'+esc(i[0])+'</h2><p>'+esc(i[1])+'</p><div class="actionbox"><b>Eksperimen praktis</b><p>'+esc(i[2])+'</p></div><div class="reflection-prompt"><b>Pertanyaan evaluasi</b><p>'+esc(insightPrompt(i))+'</p></div><div class="button-row">'+(t?'<button class="secondary" onclick="edit(\'tasks\',\''+t.id+'\')">'+(t.done?'✓ Aksi selesai':'Lihat aksi di To-do')+'</button>':'<button class="primary" onclick="createBookAction(\''+b[0]+'\','+n+')">Jadikan to-do</button>')+'<button class="secondary" onclick="reflectBook(\''+b[0]+'\','+n+')">Refleksi</button></div></article>').join('')||'<div class="panel">'+empty('Belum ada hasil','Ubah filter status atau kata kunci.')+'</div>'
+}
+function renderDetailResults(){
+ const b=getBook(bookSelected);if(!b)return;$('#insight-results').innerHTML=detailCards(b);$('#insight-count').textContent=detailRows(b).length+' dari '+b[5].length+' insight';
+}
 function bookDetail(b){
- const cards=b[5].map((i,n)=>{const t=activeAction(b[0],n);return '<div class="panel insight-panel"><div class="eyebrow">INSIGHT '+(n+1)+'</div><h2>'+esc(i[0])+'</h2><p>'+esc(i[1])+'</p><div class="actionbox"><b>Eksperimen praktis</b><p>'+esc(i[2])+'</p></div><div class="button-row">'+(t?'<button class="secondary" onclick="edit(\'tasks\',\''+t.id+'\')">'+(t.done?'✓ Aksi selesai':'Lihat aksi di To-do')+'</button>':'<button class="primary" onclick="createBookAction(\''+b[0]+'\','+n+')">Jadikan to-do</button>')+'<button class="secondary" onclick="reflectBook(\''+b[0]+'\','+n+')">Refleksi</button></div></div>'}).join('');
- return '<button class="link" onclick="bookSelected=\'\';render()">‹ Perpustakaan</button><div class="section-head"><div><h1>'+esc(b[1])+'</h1><p class="sub">'+esc(b[2])+' · '+esc(b[3])+'</p></div>'+(b[6]?'<button class="secondary" onclick="editInsight(\''+b[0]+'\')">Edit</button>':'')+'</div>'+cards+(b[4]?'<a class="source-link" href="'+esc(b[4])+'" target="_blank" rel="noopener noreferrer">Sumber tema buku (penulis/penerbit) ↗</a>':'')+'<p class="sub">Aksi yang disimpan muncul pada To-do; refleksi tersimpan sebagai catatan biasa.</p>'
+ const st=bookStats(b),pct=Math.round(st.done/b[5].length*100);
+ const chips=[['all','Semua ('+b[5].length+')'],['new','Belum dipilih ('+(b[5].length-st.linked)+')'],['active','Dalam To-do ('+(st.linked-st.done)+')'],['done','Diterapkan ('+st.done+')']].map(([k,t])=>'<button class="chip '+(bookDetailStatus===k?'active':'')+'" onclick="bookDetailStatus=\''+k+'\';render()">'+t+'</button>').join('');
+ const guidance=b[0]==='power'?'<p class="book-guidance">Buku ini membahas taktik kuasa, termasuk taktik yang tidak etis. Latihan di Ruang difokuskan pada kesadaran, perlindungan diri, integritas dan kepemimpinan bertanggung jawab, bukan manipulasi.</p>':'';
+ return '<button class="link" onclick="bookSelected=\'\';bookDetailQuery=\'\';bookDetailStatus=\'all\';render()">‹ Perpustakaan</button><div class="section-head"><div><h1>'+esc(b[1])+'</h1><p class="sub">'+esc(b[2])+' · '+esc(b[3])+'</p></div>'+(b[6]?'<button class="secondary" onclick="editInsight(\''+b[0]+'\')">Edit</button>':'')+'</div><div class="panel book-progress-panel"><div class="book-progress-top"><div><b>'+st.done+' / '+b[5].length+' insight diterapkan</b><p class="sub">'+st.linked+' tindakan telah dipilih</p></div><strong>'+pct+'%</strong></div><div class="book-progress-track"><i style="width:'+pct+'%"></i></div></div>'+guidance+'<div class="section insight-filter"><input class="search" id="insight-search" placeholder="Cari insight dalam buku ini…" aria-label="Cari insight dalam buku ini" value="'+esc(bookDetailQuery)+'" oninput="bookDetailQuery=this.value;renderDetailResults()"><div class="chips">'+chips+'</div><p class="small" id="insight-count">'+detailRows(b).length+' dari '+b[5].length+' insight</p></div><div id="insight-results">'+detailCards(b)+'</div>'+(b[4]?'<a class="source-link" href="'+esc(b[4])+'" target="_blank" rel="noopener noreferrer">Sumber tema buku (penulis/penerbit atau sumber publik) ↗</a>':'')+'<p class="sub">Materi ini adalah tema pilihan dengan latihan orisinal dan evaluasi penerapan, bukan pengganti buku. Aksi muncul pada To-do; refleksi disimpan sebagai Cornell Notes.</p>'
 }
 function createBookAction(id,num){
  const b=getBook(id);if(!b||!b[5][num])return;const x=b[5][num],existing=activeAction(id,num);if(existing){edit('tasks',existing.id);return}
- openSheet('Jadikan tindakan','<form id="editform">'+field('Tindakan','title',x[2],'text',true)+formRoom(space==='all'?x[3]:r3room())+field('Tenggat','date',today(),'date',false)+area('Rencana / ukuran keberhasilan','detail','Terinspirasi dari '+b[1]+': '+x[0]+'\n\nHasil yang ingin dicapai: ' )+'<div class="sheet-actions"><button class="primary" type="submit">Simpan ke To-do</button></div></form>');
+ openSheet('Jadikan tindakan','<form id="editform">'+field('Tindakan','title',x[2],'text',true)+formRoom(space==='all'?x[3]:r3room())+field('Tenggat','date',today(),'date',false)+area('Rencana / ukuran keberhasilan','detail','Terinspirasi dari '+b[1]+': '+x[0]+'\n\nHasil yang ingin dicapai: \n\nEvaluasi: '+insightPrompt(x))+'<div class="sheet-actions"><button class="primary" type="submit">Simpan ke To-do</button></div></form>');
  r3submit(async f=>{const title=f.title.trim();if(!title)throw Error('Tindakan wajib diisi.');const key=bookTaskId(id,num);if(db.tasks.some(t=>t.id===key)){toast('Aksi sudah dibuat');closeSheet();render();return}db.tasks.push({id:key,title,space:f.room,date:f.date||'',priority:'Sedang',detail:f.detail,done:false,updated:new Date().toISOString()});await saveR3('Aksi ditambahkan ke To-do')})
 }
 function reflectBook(id,num){
  const b=getBook(id),x=b?.[5]?.[num];if(!x)return;
- openSheet('Refleksi penerapan','<form id="editform">'+field('Judul','title','Refleksi: '+b[1],'text',true)+formRoom(space==='all'?x[3]:r3room())+area('Apa yang saya terapkan?','body','')+area('Apa hasilnya dan langkah berikutnya?','summary','')+'<div class="sheet-actions"><button class="primary" type="submit">Simpan catatan</button></div></form>');
+ openSheet('Refleksi penerapan','<form id="editform">'+field('Judul','title','Refleksi: '+b[1],'text',true)+formRoom(space==='all'?x[3]:r3room())+area('Apa yang saya terapkan?','body','','Tulis tindakan nyata, konteks, dan hasil pengamatan.')+area('Apa hasilnya dan langkah berikutnya?','summary','',insightPrompt(x))+'<div class="sheet-actions"><button class="primary" type="submit">Simpan catatan</button></div></form>');
  r3submit(async f=>{if(!f.title.trim())throw Error('Judul wajib diisi.');db.notes.push({id:uid(),title:f.title.trim(),space:f.room,date:today(),type:'cornell',category:'Refleksi buku',cues:x[0],body:f.body,summary:f.summary,updated:new Date().toISOString()});await saveR3('Refleksi disimpan di Catatan')})
 }
 function editInsight(id){
  const r=id?r3get('insight',id):null;if(id&&!r)return;const v=r||{book:'',author:'',topic:'Lainnya',insightTitle:'',insight:'',action:'',space:r3room()};
  openSheet(r?'Edit insight pribadi':'Insight baru','<form id="editform">'+field('Judul buku / sumber','book',v.book,'text',true)+field('Penulis','author',v.author)+'<label>Topik</label><select name="topic">'+options(bookTopics.slice(1).map(t=>[t,t]),v.topic)+'</select>'+formRoom(v.space)+field('Judul insight','insightTitle',v.insightTitle,'text',true)+area('Pemahaman dengan kata sendiri','insight',v.insight)+area('Tindakan yang akan diterapkan','action',v.action)+'<div class="sheet-actions">'+(r?'<button type="button" class="secondary danger" onclick="removeInsight(\''+r.id+'\')">Hapus</button>':'')+'<button class="primary" type="submit">Simpan insight</button></div></form>');
- r3submit(async f=>{if(!f.book.trim()||!f.insightTitle.trim())throw Error('Judul sumber dan insight wajib diisi.');const key=r?.id||'ri-custom-'+uid();putR3('insight',key,f.room,f.book,{book:f.book.trim(),author:f.author,topic:f.topic,insightTitle:f.insightTitle.trim(),insight:f.insight,action:f.action||'Tentukan satu eksperimen dari insight ini.'});bookSelected=key;await saveR3('Insight disimpan')})
+ r3submit(async f=>{if(!f.book.trim()||!f.insightTitle.trim())throw Error('Judul sumber dan insight wajib diisi.');const key=r?.id||'ri-custom-'+uid();putR3('insight',key,f.room,f.book,{book:f.book.trim(),author:f.author,topic:f.topic,insightTitle:f.insightTitle.trim(),insight:f.insight,action:f.action||'Tentukan satu eksperimen dari insight ini.'});bookSelected=key;bookDetailQuery='';bookDetailStatus='all';await saveR3('Insight disimpan')})
 }
 async function removeInsight(id){if(!confirm('Hapus insight ini? To-do dan refleksi yang telah dibuat akan tetap ada.'))return;delR3('insight',id);bookSelected='';await saveR3('Insight dihapus')}
 
