@@ -1,0 +1,9 @@
+RUANG — LIFE & WORK / VERSI 1.0
+
+1. Ekstrak paket ZIP. Unggah index.html, manifest.webmanifest, sw.js, icon-192.png dan icon-512.png ke satu folder hosting statis HTTPS (misalnya GitHub Pages atau Netlify). Jangan mengganti lokasi relatif file. Hosting belum dibuat oleh pembuat aplikasi.
+2. Buka URL HTTPS hasil hosting di Safari pada iPhone. Pilih Bagikan > Tambahkan ke Layar Utama > Buka sebagai App Web (jika tersedia) > Tambah.
+3. Buka ikon Ruang saat masih online agar service worker menyimpan file aplikasi. Setelah itu, aplikasi dapat bekerja offline selama cache masih tersedia.
+4. Catatan, agenda, tugas dan planner disimpan di penyimpanan lokal perangkat. Tidak dikirim ke server. Gunakan Pengaturan > Ekspor backup JSON secara rutin dan simpan file di Files/iCloud Drive sesuai kebutuhan. Impor akan mengganti semua data setelah konfirmasi.
+5. Belum ada sinkronisasi Apple Calendar/iCloud atau notifikasi pengingat, akun, enkripsi khusus, maupun publikasi App Store. Penyimpanan browser dapat hilang jika data situs dihapus. Hindari data pekerjaan rahasia apabila perangkat/hosting belum sesuai kebijakan organisasi.
+
+Penggunaan: pilih Semua, Kerja, atau Pribadi di bagian atas. Planner pada ruang Semua menampilkan rencana Kerja; pilih Pribadi untuk mengisi rencana pribadi. Format Cornell: kata kunci/pertanyaan, catatan utama, ringkasan. Tugas dapat dicentang, diubah dan dihapus. Agenda dan tenggat ditandai pada kalender. Planner otomatis menyimpan perubahan.
