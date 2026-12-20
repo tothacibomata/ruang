@@ -1,5 +1,5 @@
 'use strict';
-// Ruang 2.0: no third-party JavaScript. Firebase REST calls use the user's ID token.
+// Ruang 3.0 (vault protocol v2): no third-party JavaScript. Firebase REST calls use the user's ID token.
 const CFG='ruang-v2-firebase', ACTIVE='ruang-v2-active', LAST_CLOUD='ruang-v2-last-cloud', LOCAL_CACHE='ruang-v2-local-vault', CACHE_PREFIX='ruang-v2-cache:', VERSION=2;
 const encoder=new TextEncoder(), decoder=new TextDecoder('utf-8',{fatal:true});
 const clone=x=>JSON.parse(JSON.stringify(x));
@@ -43,7 +43,9 @@ function mergeData(base,local,remote){
   const maps=[base,local,remote].map(d=>new Map(d[k].map(o=>[o.id,o])));
   for(const id of new Set(maps.flatMap(m=>[...m.keys()]))){
    const [b,l,r]=maps.map(m=>m.get(id));let selected;
-   if(equal(l,r)) selected=l;
+   const habitMerge=k==='notes'?mergeHabitLog(b,l,r):null;
+   if(habitMerge)selected=habitMerge;
+   else if(equal(l,r)) selected=l;
    else if(equal(l,b)) selected=r;
    else if(equal(r,b)) selected=l;
    else{
@@ -329,7 +331,7 @@ settings=function(){
  if(!legacy)body+='<button class="link full" onclick="switchLegacy()">Buka ruang lokal lama (terpisah)</button>';
  body+='</div>';
  if(!locked)body+='<div class="settings-row"><h3>Backup & migrasi</h3><p class="sub">'+(legacy?'Backup versi lama tidak terenkripsi. Simpan aman.':'Backup terenkripsi membutuhkan frasa rahasia yang dipakai saat backup.')+'</p><button class="secondary full" onclick="exportData()">Ekspor '+(legacy?'backup JSON (plain)':'backup terenkripsi')+'</button><label>Gabungkan backup JSON lama atau terenkripsi</label><input type="file" accept=".json,application/json" onchange="importPrivate(this)">'+(!legacy&&hasData(readLegacy())?'<button class="secondary full" onclick="migrateLegacy()">Salin data v1 ke vault ini</button>':'')+(hasData(readLegacy())?'<button class="link danger" onclick="removeLegacy()">Hapus salinan lama setelah backup</button>':'')+'</div>';
- body+='<div class="settings-row"><h3>Ruang 2.0 · Private Sync</h3><p class="sub">Kunci otomatis setelah 5 menit tidak aktif. Frasa rahasia tidak disimpan atau dikirim; simpan di password manager. Vault cloud sinkron berkala saat aplikasi terbuka & online. Jangan simpan informasi yang dilarang kebijakan organisasi.</p></div></div>';
+ body+='<div class="settings-row"><h3>Ruang 3.0 · Life & Work</h3><p class="sub">Kunci otomatis setelah 5 menit tidak aktif. Frasa rahasia tidak disimpan atau dikirim; simpan di password manager. Vault cloud sinkron berkala saat aplikasi terbuka & online. Jangan simpan informasi yang dilarang kebijakan organisasi.</p></div></div>';
  openSheet('Pengaturan',body);
 };
 window.addEventListener('online',()=>scheduleSync(0));
