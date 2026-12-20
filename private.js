@@ -1,5 +1,5 @@
 'use strict';
-// Ruang 3.1 (vault protocol v2): no third-party JavaScript. Firebase REST calls use the user's ID token.
+// Ruang 3.2 (vault protocol v2): no third-party JavaScript. Firebase REST calls use the user's ID token.
 const CFG='ruang-v2-firebase', ACTIVE='ruang-v2-active', LAST_CLOUD='ruang-v2-last-cloud', LOCAL_CACHE='ruang-v2-local-vault', CACHE_PREFIX='ruang-v2-cache:', VERSION=2;
 const encoder=new TextEncoder(), decoder=new TextDecoder('utf-8',{fatal:true});
 const clone=x=>JSON.parse(JSON.stringify(x));
@@ -52,7 +52,7 @@ function mergeData(base,local,remote){
     conflicts++;
     // Edit vs deletion: retain the edited item; never discard content.
     if(!l||!r) selected=l||r;
-    else {selected=r;out[k].push({...l,id:uid(),title:l.title+' (salinan konflik)',updated:new Date().toISOString()});}
+    else {selected=r;const financial=k==='notes'&&String(l.category||'').startsWith(R3+'finance');if(financial){out[k].push({id:uid(),title:'Konflik keuangan — periksa salinan',space:'personal',date:today(),updated:new Date().toISOString(),type:'plain',category:'Konflik sinkronisasi',body:'Dua perangkat mengedit isian keuangan yang sama. Versi cloud tetap dihitung. Salinan lokal di bawah hanya untuk pemeriksaan; tidak dihitung dua kali.\n'+l.body,cues:'',summary:''})}else out[k].push({...l,id:uid(),title:l.title+' (salinan konflik)',updated:new Date().toISOString()});}
    }
    if(selected)out[k].push(clone(selected));
   }
@@ -331,7 +331,7 @@ settings=function(){
  if(!legacy)body+='<button class="link full" onclick="switchLegacy()">Buka ruang lokal lama (terpisah)</button>';
  body+='</div>';
  if(!locked)body+='<div class="settings-row"><h3>Backup & migrasi</h3><p class="sub">'+(legacy?'Backup versi lama tidak terenkripsi. Simpan aman.':'Backup terenkripsi membutuhkan frasa rahasia yang dipakai saat backup.')+'</p><button class="secondary full" onclick="exportData()">Ekspor '+(legacy?'backup JSON (plain)':'backup terenkripsi')+'</button><label>Gabungkan backup JSON lama atau terenkripsi</label><input type="file" accept=".json,application/json" onchange="importPrivate(this)">'+(!legacy&&hasData(readLegacy())?'<button class="secondary full" onclick="migrateLegacy()">Salin data v1 ke vault ini</button>':'')+(hasData(readLegacy())?'<button class="link danger" onclick="removeLegacy()">Hapus salinan lama setelah backup</button>':'')+'</div>';
- body+='<div class="settings-row"><h3>Ruang 3.1 · Life & Work</h3><p class="sub">Kunci otomatis setelah 5 menit tidak aktif. Frasa rahasia tidak disimpan atau dikirim; simpan di password manager. Vault cloud sinkron berkala saat aplikasi terbuka & online. Jangan simpan informasi yang dilarang kebijakan organisasi.</p></div></div>';
+ body+='<div class="settings-row"><h3>Ruang 3.2 · Life & Work</h3><p class="sub">Kunci otomatis setelah 5 menit tidak aktif. Frasa rahasia tidak disimpan atau dikirim; simpan di password manager. Vault cloud sinkron berkala saat aplikasi terbuka & online. Jangan simpan informasi yang dilarang kebijakan organisasi.</p></div></div>';
  openSheet('Pengaturan',body);
 };
 window.addEventListener('online',()=>scheduleSync(0));
